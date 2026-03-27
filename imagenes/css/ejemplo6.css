@@ -1,0 +1,10 @@
+.hover-imagen{
+    width: 300px;
+    height: 250px;
+    transition: 0.5;
+}
+
+.hover-imagen:hover{
+    content: url('../img/img3.png');
+    transform: scale(1.1);
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input</title>
+</head>
+<body>
+    <form action="registro.php" method="post" enctype="multipart/form-data">
+        <!-- onsubmit="registro.php()" -->
+
+        <label for="">Nombre</label>
+        <input type="text" name="nombre" minlength="3" maxlength="15" id="nombre" required><br><br>
+
+
+        <label for="">Email</label>
+        <input type="email" name="email" id="email" required><br><br>
+    
+        <label for="">contraseña</label>
+        <input type="password" name="contrasena" id="contrasena" minlength="8" required><br><br>
+
+        <label for="edad">Edad</label>
+        <input type="number" name="edad" id="edad" min="0"><br><br>
+
+        <label for="fecha">ingresar fecha de Nacimiento</label>
+        <input type="date" name="fecha" id="fecha" required><br><br>
+
+        <label for="archivoID">Subir documento de identidad</label>
+        <input type="file" name="archivoID" id="archivoID" required><br><br>
+        <input type="submit" value="Enviar">
+    </form>
+    </form>
+
+</body>
+</html>
+<!-- < -->
